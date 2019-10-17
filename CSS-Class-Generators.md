@@ -53,3 +53,23 @@ It should be applied to an element wrapping an `img`:
 #### Notes:
 * The `img` should be the only child of `a-crop`.
 * Pairs well with `o-figure` in larva-patterns, added to the `o_figure_crop_class` object property
+
+# a-grid
+
+## Use in a project:
+
+To add new grids in a project, create a-grid.{chunk}.inline.scss and add the following:
+
+```langauge-scss
+$grids: (
+	(
+		columns: 4,
+		spans: ( 2, 3, ),
+		breakpoint: tablet,
+	),
+);
+
+@include a-grid( $grids );
+```
+
+See the a-grid README for usage examples.

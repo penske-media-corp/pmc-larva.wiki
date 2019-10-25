@@ -1,6 +1,6 @@
 This document is a general area for collecting rules and guidelines for naming. 
 
-## Use the names `inner` and `outer` instead of `wrapper`
+## Use the words `inner` and `outer` instead of `wrapper`
 
 The word "wrapper" should only appear in association with `lrv-a-wrapper`, or any related algorithm that contains a max-width and margins l/r auto. When naming elements with a wrapping nature in patterns, use the words `inner` and `outer`. 
 

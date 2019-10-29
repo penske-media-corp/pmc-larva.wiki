@@ -17,10 +17,11 @@ Available generators:
 
 @import 'setup';
 
-@include a-crop(
-		'16x9': (16, 9)
-	) );
+$aspect-ratios: (
+	'16x9': (16, 9),
 );
+
+@include a-crop( $aspect-ratios );
 ```
 
 This will output the following CSS:

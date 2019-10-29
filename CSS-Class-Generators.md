@@ -39,7 +39,6 @@ It should be applied to an element directly wrapping an `img`, or `c_lazy_image_
 
 #### Notes:
 * The `img` should be the only child of `a-crop`.
-* Pairs well with `o-figure` in larva-patterns, added to the `o_figure_crop_class` object property
 
 # a-grid
 

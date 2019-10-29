@@ -24,23 +24,9 @@ $aspect-ratios: (
 @include a-crop( $aspect-ratios );
 ```
 
-This will output the following CSS:
+This will output the selector `a-crop-16x9`. 
 
-```language:css
-.a-crop-16x9 {
-	position: relative;
-	padding-bottom: calc( ( 16 / 9 ) * 100% );
-
-	img {
-		position: absolute;
-		width: 100%;
-		height: 100%;
-		object-fit: cover;
-	}
-}
-```
-
-It should be applied to an element wrapping an `img`:
+It should be applied to an element directly wrapping an `img`, or `c_lazy_image_crop_class` in c_lazy_image. 
 
 ```language:html
 <figure>

@@ -1,4 +1,4 @@
-## Glossary
+## Patterns
 <dl>
   <dt>Pattern</dt>
   <dd>A pattern is markup that supports configuration for both data and HTML attribute values.</dd>
@@ -15,5 +15,13 @@
   <dt>Object</dt>
   <dd></dd>
   <dt>Module</dt>
+  <dd></dd>
+</dl>
+
+## Assets
+<dl>
+  <dt>Entry Point</dt>
+  <dd></dd>
+  <dt>Chunk</dt>
   <dd></dd>
 </dl> 

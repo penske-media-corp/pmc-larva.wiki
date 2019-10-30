@@ -7,7 +7,7 @@
   <dt>Node Prototype</dt>
   <dd>A pattern's Node prototype is a Node.js file stored alongside its Twig file. It exports an object containing default values for the pattern's configuration.</dd>
   <dt>JSON Prototype</dt>
-  <dd>The JSON prototype is the object exported from the Node prototype, written to a JSON file by way of a script.</dd>
+  <dd>The JSON prototype is the object exported from the Node prototype, written to a separate file as JSON.</dd>
   <dt>Derivative</dt>
   <dd></dd>
   <dt>Component</dt>

@@ -10,15 +10,31 @@
   <dd>The JSON prototype is the object exported from the Node prototype, written to a separate file as JSON.</dd>
   <dt>Derivative</dt>
   <dd></dd>
+  <dt>Controller</dt>
+  <dd></dd>
   <dt>Component</dt>
   <dd></dd>
   <dt>Object</dt>
   <dd></dd>
   <dt>Module</dt>
   <dd></dd>
+  <dt>One-off</dt>
+  <dd></dd>
 </dl>
 
 ## CSS
+<dl>
+  <dt>Generic</dt>
+  <dd></dd>
+  <dt>Algorithms</dt>
+  <dd></dd>
+  <dt>Utilities</dt>
+  <dd></dd>
+  <dt>JS</dt>
+  <dd></dd>
+  <dt>One-off</dt>
+  <dd></dd>
+</dl>
 
 ## Asset Building
 <dl>

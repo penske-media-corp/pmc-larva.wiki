@@ -34,12 +34,16 @@
   <dd></dd>
   <dt>One-off</dt>
   <dd></dd>
+  <dt>Chunk</dt>
+  <dd></dd>
+  <dt>Inline</dt>
+  <dd></dd>
+  <dt>Async</dt>
+  <dd></dd>
 </dl>
 
 ## Asset Building
 <dl>
   <dt>Entry Point</dt>
-  <dd></dd>
-  <dt>Chunk</dt>
   <dd></dd>
 </dl> 

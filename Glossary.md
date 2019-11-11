@@ -12,13 +12,19 @@
   <dd>A prototype variant is method to extend a pattern's prototype in order to adjust CSS classes so the pattern can be used in a different context e.g. patterns/modules/header/header.prototype.vip.js</dd>
   <dt>Controller</dt>
   <dd>The controller is a PHP template part that corresponds directly with a module. In this file, the prototype JSON is used to construct a default object with CSS classes. This object properties with dummy data for text, URLs, or image sources, are overwritten with real data.</dd>
+</dd>
+
 ## Pattern Types
-  <dt>Component</dt>
-  <dd></dd>
-  <dt>Object</dt>
-  <dd></dd>
+
+Although Larva does not use the same terminology, it is helpful to be familiar with the concepts in [atomic design](http://atomicdesign.bradfrost.com/chapter-2/#the-atomic-design-methodology) for understanding the pattern types.
+
+<dl>
+  <dt>Component (c-*)</dt>
+  <dd>A component is the smallest piece of interface, or "atoms" in atomic design. Components are generally oriented around a single HTML tag, along with a few options. Examples: `c-span`, `c-link`, `c-button` (which can either be a button tag or an anchor tag), and `c-icon` for pull icons from the SVG sprite.</dd>
+  <dt>Object (o-*)</dt>
+  <dd>Objects are akin to "molecules" in atomic design. Objects include 1 or more components or objects. Objects are re-usable and should be named according to their semantic HTML, not according to where they are used on the UI. Examples: `o-nav` is a nav around an unordered list, `o-figure`, `o-tease` is supports an image next to a heading and dek, `o-email-capture-form` is a simple email form with input.</dd>
   <dt>Module</dt>
-  <dd></dd>
+  <dd>Modules are the highest level of interface, and do not have a namespace. Their names should correspond with product and design terminology, and they are not intended to be re-usable, though in some cases, one module is used in multiple places. This should be rare. Modules are build with containing markup, objects, and components. Examples: `header`, `header-sticky`, `trending-stories-roadblock`, `author`, `editors-pick`.</dd>
   <dt>One-off</dt>
   <dd></dd>
 </dl>

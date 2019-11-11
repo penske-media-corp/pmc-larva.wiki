@@ -1,7 +1,7 @@
 ## Pattern Architecture
 <dl>
   <dt>Pattern</dt>
-  <dd>A pattern is markup that supports configuration for both data and HTML attribute values.</dd>
+  <dd>A pattern is markup supporting configuration for both data and HTML attribute values via an data object, called the pattern prototype. Each pattern has its own directory inside src/patterns</dd>
   <dt>Twig file</dt>
   <dd>A pattern's Twig file is the originating source of its markup.</dd>
   <dt>Node Prototype</dt>

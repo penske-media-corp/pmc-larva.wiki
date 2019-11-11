@@ -1,15 +1,15 @@
 ## Pattern Architecture
 <dl>
   <dt>Pattern</dt>
-  <dd>A pattern is markup supporting configuration for both data and HTML attribute values via an data object, called the pattern prototype. Each pattern has its own directory inside src/patterns, and its own built template part inside template-parts/patterns</dd>
+  <dd>A pattern is markup supporting configuration for both data and HTML attribute values via an data object, called the pattern prototype. Each pattern has its own directory inside `project/assets/src/patterns`, and its own built template part inside `project/template-parts/patterns`</dd>
   <dt>Twig file</dt>
   <dd>A pattern's Twig file is the originating source of its markup.</dd>
   <dt>Node Prototype</dt>
-  <dd>A pattern's Node prototype is a Node.js file stored alongside its Twig file. It exports an object containing default values for the pattern's configuration e.g. patterns/modules/header/header.prototype.js.</dd>
+  <dd>A pattern's Node prototype is a Node.js file stored alongside its Twig file. It exports an object containing default values for the pattern's configuration e.g. `project/assets/src/patterns/modules/header/header.prototype.js`.</dd>
   <dt>JSON Prototype</dt>
   <dd>The JSON prototype is the object exported from the Node prototype, written to a separate file as JSON so that it can provide default values to PHP.</dd>
   <dt>Prototype Variant</dt>
-  <dd>A prototype variant is method to extend a pattern's prototype in order to adjust CSS classes so the pattern can be used in a different context e.g. patterns/modules/header/header.prototype.vip.js</dd>
+  <dd>A prototype variant is method to extend a pattern's prototype in order to adjust CSS classes so the pattern can be used in a different context e.g. `project/assets/src/patterns/modules/header/header.prototype.vip.js`</dd>
   <dt>Controller</dt>
   <dd>The controller is a PHP template part that corresponds directly with a module. In this file, the prototype JSON is used to construct a default object with CSS classes. This object properties with dummy data for text, URLs, or image sources, are overwritten with real data.</dd>
 </dd>
@@ -26,7 +26,7 @@ Although Larva does not use the same terminology, it is helpful to be familiar w
   <dt>Module</dt>
   <dd>Modules are the highest level of interface, and do not have a namespace. Their names should correspond with product and design terminology, and they are not intended to be re-usable, though in some cases, one module is used in multiple places. This should be rare. Modules are build with containing markup, objects, and components. Examples: `header`, `header-sticky`, `trending-stories-roadblock`, `author`, `editors-pick`.</dd>
   <dt>One-off</dt>
-  <dd></dd>
+  <dd>A one-off pattern is a pattern that, for whatever reason, could not be built with the system architecture. These should be extremely rare and avoided at all costs. One-offs tend to occur when we rely on markup output by WordPress, or when we need to manipulate the rendering with PHP. `latest-news-stories-river` in Art News is an an example, where we needed to programmatically add modules according to an iterator. We should look for a way to avoid this in the future.</dd>
 </dl>
 
 ## CSS

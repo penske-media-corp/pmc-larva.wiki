@@ -18,6 +18,7 @@
 
 Although Larva does not use the same terminology, it is helpful to be familiar with the concepts in [atomic design](http://atomicdesign.bradfrost.com/chapter-2/#the-atomic-design-methodology) for understanding the pattern types.
 
+Patterns can either originate in the Larva mono-repo, or they can be built at the project-level. 
 <dl>
   <dt>Component (c-*)</dt>
   <dd>A component is the smallest piece of interface, or "atoms" in atomic design. Components are generally oriented around a single HTML tag, along with a few options. Examples: `c-span`, `c-link`, `c-button` (which can either be a button tag or an anchor tag), and `c-icon` for pull icons from the SVG sprite.

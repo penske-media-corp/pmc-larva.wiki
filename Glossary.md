@@ -3,7 +3,7 @@
   <dt>Pattern</dt>
   <dd>A pattern is markup supporting configuration for both data and HTML attribute values via an data object, called the pattern prototype. Each pattern has its own directory inside `project/assets/src/patterns`, and its own built template part inside `project/template-parts/patterns`</dd>
   <dt>Twig file</dt>
-  <dd>A pattern's Twig file is the originating source of its markup. Any instance of the markup in another language is the result of a parser built for transforming the Twig.</dd>
+  <dd>A pattern's Twig file is the originating source of its markup. Any instance of the markup in another language is the result of a parsing script that transforms the Twig.</dd>
   <dt>Node Prototype</dt>
   <dd>A pattern's Node prototype is a Node.js file stored alongside its Twig file. It exports an object containing default values for the pattern's configuration e.g. `project/assets/src/patterns/modules/header/header.prototype.js`.</dd>
   <dt>JSON Prototype</dt>

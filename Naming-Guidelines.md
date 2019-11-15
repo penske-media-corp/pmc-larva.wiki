@@ -21,8 +21,8 @@ For utilities requiring a modifier such as top/right/bottom/left, use the follow
 * `.u-padding-t-n1`
 * `.u-padding-lr-1`
 * `.u-padding-a-1`
-* `.u-border-t-2-blue` (you may omit solid for borders, blue corresponds to the name of the $color-* variable)
-* `.u-border-a-5-red`
+* `.u-border-t-2`
+* `.u-border-a-5`
 
 In most cases (padding and margin), a generator mixin will take care of naming the classes.
 

@@ -18,11 +18,14 @@ For values that contain multiple entries, e.g. transforms or borders, the values
 For utilities requiring a modifier such as top/right/bottom/left, use the following pattern:
 
 * `.u-margin-r-auto`
-* `.u-padding-t-n1`
-* `.u-padding-lr-1`
-* `.u-padding-a-1`
-* `.u-border-t-2`
-* `.u-border-a-5`
+* `.u-margin-t-n4` - `margin-top: -4rem`
+* `.u-padding-lr-1` - `padding-left: 1rem; padding-right: 1rem`
+* `.u-padding-a-1` - `padding: 1rem;`
+
+For border utilities, the border color and its size should be separated.
+* `.u-border-t-2` - `border-top: 2px solid;`
+* `.u-border-a-5`- `border: 5px solid;`
+* `.u-border-color-brand-primary` - A border-color set to the color-brand-primary token.
 
 In most cases (padding and margin), a generator mixin will take care of naming the classes.
 

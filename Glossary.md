@@ -49,9 +49,9 @@ A one-off pattern is a pattern that, for whatever reason, could not be built wit
 
 (Exclusively project-level)
 
-## CSS
+# CSS
 
-CSS is Larva is rooted in the concept of functional CSS, or utility-driven CSS where, instead of naming a piece of UI and writing styles for it, CSS is written by composing single-declaration classes in the class attribute. It is almost like writing inline styles. In order to make this approach useful, a code-base must have a means of re-using the composed classes. In Larva, this happens via the JSON prototypes, or classes written directly into markup that are re-used across the site.
+CSS in Larva is rooted in the concept of functional CSS, or utility-driven CSS where, instead of naming a piece of UI and writing styles for it, CSS is written by composing single-declaration classes in the class attribute. It is almost like writing inline styles. In order to make this approach useful, a code-base must have a means of re-using the composed classes. In Larva, this happens via the JSON prototypes, or classes written directly into markup that are re-used across the site.
 
 The CSS architecture used in Larva is ITCSS, modified to be oriented around functional CSS vs. semantically named classes, and includes the addition of CSS algorithms.
 

@@ -1,4 +1,30 @@
+
 This document is a general area for collecting rules and guidelines for naming. 
+
+## Naming Utilities
+
+The general algorithm for naming utilities, as evidenced above, is: .u-[pattern||property]-[value] where pattern corresponds to the file name of the pattern.
+
+Unfortunately, there is some technical debt in Larva around the units used when naming certain types of utility class. These are as follows:
+
+* Margins and padding: `rem`
+* Font size, border, transform: `px`
+
+For values that contain multiple entries, e.g. transforms or borders, the values should be separated by hyphens. n represents negative, and p represents percent.
+
+`.u-transform-x-10-y-10`
+`.u-transform-x-n10-y-50p`
+
+For utilities requiring a modifier such as top/right/bottom/left, use the following pattern:
+
+* `.u-margin-r-auto`
+* `.u-padding-t-n1`
+* `.u-padding-lr-1`
+* `.u-padding-a-1`
+* `.u-border-t-2-blue` (you may omit solid for borders, blue corresponds to the name of the $color-* variable)
+* `.u-border-a-5-red`
+
+In most cases (padding and margin), a generator mixin will take care of naming the classes.
 
 ## Use the words `inner` and `outer` instead of `wrapper`
 

@@ -1,6 +1,7 @@
 ### Larva PRs
 
 * Adding a new option to a pattern: https://github.com/penske-media-corp/pmc-larva/pull/102/file
+* Coding conventions for the node prototypes: https://github.com/penske-media-corp/pmc-larva/pull/112
 
 ### Project PRs
 

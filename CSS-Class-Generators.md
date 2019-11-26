@@ -59,3 +59,17 @@ $grids: (
 ```
 
 See the a-grid README for usage examples.
+
+## Basic Utility Generator
+```language-scss
+// In src/scss/00-settings/colors.scss, or similar
+$colors-map: (
+	'color-magenta': #913769,
+);
+
+// In src/scss/03-utilities/u-color.common.async.scss
+@include basic-utility-generator( 'color', (
+	'color-magenta',
+), $colors-map );
+
+// Outputs selector .u-color-magenta

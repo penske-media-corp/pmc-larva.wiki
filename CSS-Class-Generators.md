@@ -67,8 +67,8 @@ The basic utility generator will generate utility classes based on a map of valu
 ```language-scss
 basic-utility-generator( 
   $property (string), 
-  $colors (list), 
-  $map-containing-colors (map)
+  $values (list), 
+  $map-containing-values (map)
 );
 ```
 

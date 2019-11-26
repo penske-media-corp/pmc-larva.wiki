@@ -61,15 +61,31 @@ $grids: (
 See the a-grid README for usage examples.
 
 ## Basic Utility Generator
-```language-scss
-// In src/scss/00-settings/colors.scss, or similar
-$colors-map: (
-	'color-magenta': #913769,
-);
 
+The basic utility generator will generate utility classes based on a map of values.
+
+```language-scss
+basic-utility-generator( 
+  $property (string), 
+  $colors (list), 
+  $map-containing-colors (map)
+);
+```
+
+Before building UI, it is recommended to assemble all color values that _do not_ fit into tokens, in a Sass map in `src/scss/00-settings/colors.scss`. Like this:
+
+```language-scss
+$colors-map: (
+	'magenta': #913769,
+);
+```
+
+Make sure the variables file is included in `src/scss/setup.scss`, and then add the following to the utility file to use the generator:
+
+```
 // In src/scss/03-utilities/u-color.common.async.scss
 @include basic-utility-generator( 'color', (
-	'color-magenta',
+	'magenta',
 ), $colors-map );
-
-// Outputs selector .u-color-magenta
+```
+This will output the selector `u-color-magenta`.

@@ -40,9 +40,9 @@ It should be applied to an element directly wrapping an `img`, or `c_lazy_image_
 #### Notes:
 * The `img` should be the only child of `a-crop`.
 
-# a-grid
+## a-grid
 
-## Use in a project:
+### Use in a project:
 
 To add new grids in a project, create a-grid.{chunk}.inline.scss and add the following:
 

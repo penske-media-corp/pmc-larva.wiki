@@ -72,22 +72,32 @@ basic-utility-generator(
 );
 ```
 
-Before building UI, it is recommended to assemble all color values that _do not_ fit into tokens, in a Sass map in `src/scss/00-settings/colors.scss`. Like this:
+### Setting Up Values
+
+Before building UI, it is recommended to assemble all color values that _do not_ fit into tokens, in a Sass map in `src/scss/00-settings/colors.scss`. 
+
+Here is an example of handling color values that do not fit exactly into tokens - one is totally outside of tokens, one is a modification of the token. 
 
 ```language-scss
 $colors-map: (
 	'color-magenta': #913769,
+	'color-brand-primary-faded': lighten( map-get( $TOKENS-MAP, color-brand-primary ), 20% )
 );
 ```
 
-The name of the output class will be `u-$KEY`, so it is recommended to include the property name in the key of the map for readability.
+The name of the output class will be `u-$KEY`, so it is recommended to include the property name in the key of the map for readability. Each map should be consist only of values relevant to a specific property e.g. `color-magenta` should not be in a `$background-colors-map`, but `background-color-magenta: map-get( color-magenta, colors-map )` is an acceptable entry.
+
+### Using the generator
 
 Make sure the variables file is included in `src/scss/setup.scss`, and then add the following to the utility file to use the generator:
 
 ```
 // In src/scss/03-utilities/u-color.common.async.scss
+@import 'setup';
+
 @include basic-utility-generator( 'color', (
 	'color-magenta',
+	'color-brand-primary-faded',
 ), $colors-map );
 ```
-This will output the utility `u-color-magenta`. 
+This will output the utilities `u-color-magenta` and `u-color-brand-primary-faded`. 

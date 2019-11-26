@@ -62,7 +62,7 @@ See the a-grid README for usage examples.
 
 ## Basic Utility Generator
 
-The basic utility generator will generate utility classes based on a map of values.
+The basic utility generator will generate utility classes based on a map of values. See the [source here](https://github.com/penske-media-corp/pmc-larva/blob/master/packages/larva-scss/lib/tools/generators/_basic-utility-generator.scss).
 
 ```language-scss
 basic-utility-generator( 
@@ -76,16 +76,18 @@ Before building UI, it is recommended to assemble all color values that _do not_
 
 ```language-scss
 $colors-map: (
-	'magenta': #913769,
+	'color-magenta': #913769,
 );
 ```
+
+The name of the output class will be `u-$KEY`, so it is recommended to include the property name in the key of the map for readability.
 
 Make sure the variables file is included in `src/scss/setup.scss`, and then add the following to the utility file to use the generator:
 
 ```
 // In src/scss/03-utilities/u-color.common.async.scss
 @include basic-utility-generator( 'color', (
-	'magenta',
+	'color-magenta',
 ), $colors-map );
 ```
-This will output the selector `u-color-magenta`.
+This will output the utility `u-color-magenta`. 

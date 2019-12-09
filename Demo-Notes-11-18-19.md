@@ -30,6 +30,11 @@ Review the background and "why" of Larva / problems it solves - see root [README
 * Recommended editor is VSCode
 * Create Workspace with cloned Larva repo and theme
 * Install this VSCode extension for [CSS class IntelliSense](https://marketplace.visualstudio.com/items?itemName=Zignd.html-css-class-completion)
+* Open user settings and add these lines (via command palette: `>Preferences: Open Settings (JSON)`)
+```json
+"html-css-class-completion.includeGlobPattern": "/**/build/**/*.css",
+"html-css-class-completion.enableEmmetSupport": true
+```
 * Open AMH theme in a separate editor window for reference and copy/paste.
 
 ### Building UI

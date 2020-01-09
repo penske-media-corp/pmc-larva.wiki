@@ -12,4 +12,4 @@ You will need to have access to the Bitbucket repos to view these PRs.
 * Extending a-icon: https://bitbucket.org/penskemediacorp/pmc-artnews-2019/pull-requests/445/add-square-icon-to-profile
 
 ### Adding Larva to an existing site
-* Batch 1 of installing Larva and building the CSS: https://bitbucket.org/penskemediacorp/pmc-deadline-2019/pull-requests/606/video-landing-refactor-batch-1-adding
+* Batch 1 of installing Larva and building the CSS in Deadline: https://bitbucket.org/penskemediacorp/pmc-deadline-2019/pull-requests/606/video-landing-refactor-batch-1-adding

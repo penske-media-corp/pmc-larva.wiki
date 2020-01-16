@@ -135,15 +135,4 @@ The above script overwrites the title text for o-nav and applies CSS for a new f
 
 ## SVGs: Sprite, Icons, and Logos
 
-An SVG icon sprite is provided by larva-svg that includes basic, brand-agnostic icons such as social icons, a print icon, search, and envelope. 
-
-To add project-level icons, add an SVG to assets/svg/icons and run the build icons command specified above.
-
-To use SVG icons in CSS, you should:
-
-1. Optimize the SVG [SVGOMG GUI here](https://jakearchibald.github.io/svgomg/)
-2. Add the SVG source to a Sass variable
-3. Inline the SVG using `a-icon` in src/patterns/06-algorithms/a-icon/a-icon.scss
-
-To use an inline SVG outside of CSS or a sprite, add the SVG to src/images/, and run the command:
-`node_modules/.bin/svgo -f src/images -o build/images` to output optimized SVGs to the build/images directory.
+Refer to [this page](https://github.com/penske-media-corp/pmc-larva/wiki/SVG-Workflow) for notes on using SVG in Larva themes.

@@ -1,4 +1,4 @@
-# SVG Workflow
+In Larva projects, SVGs can be used via an icon sprite, inline in CSS, or as directly inlined SVG e.g. not the sprite.
 
 ## SVG Icon Sprite
 
@@ -8,6 +8,8 @@ To add project-level icons, add an SVG to assets/svg/icons and run the build com
 README.
 
 [c-icon](https://github.com/penske-media-corp/pmc-larva/tree/master/packages/larva-patterns/components/c-icon) is intended to work directly with the SVG icon sprite, and you should definitely use it!
+
+Note: the spite should be loaded using the [ajaxIconSprite JS](https://github.com/penske-media-corp/pmc-larva/blob/master/packages/larva-js/src/utils/ajaxIconSprite.js) module, and icons may be briefly invisible while it is loaded. If your SVG needs to be visible immediately (e.g. logo in the header), use the inline SVG method described below.
 
 ## SVG in CSS 
 

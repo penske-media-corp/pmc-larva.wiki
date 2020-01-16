@@ -1,5 +1,3 @@
-# UI Development Workflow Overview
-
 This workflow will take some getting used to, but once you get the hang of it, you will find you are able to build UI quickly and safely. 
 
 ## Before you begin:

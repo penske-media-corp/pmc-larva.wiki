@@ -13,4 +13,7 @@ To use SVG icons in CSS, you should:
 2. Add the SVG source to a Sass variable
 3. Add the SVG as an extension of the `a-icon` CSS algorithm at the project-level. Refer to [this implementation in ArtNews](https://bitbucket.org/penskemediacorp/pmc-artnews-2019/src/master/assets/src/scss/02-algorithms/a-icon.common.async.scss).
 
+## Inline SVG
 To use an inline SVG outside of CSS or a sprite, add the SVG to src/svg/, and run the command: node_modules/.bin/svgo -f src/svg -o build/svg to output optimized SVGs to the build/svg directory.
+
+To use inline SVG in templates, refer to [c-logo](https://bitbucket.org/penskemediacorp/pmc-artnews-2019/src/master/assets/src/patterns/components/c-logo/c-logo.twig) in ArtNews.

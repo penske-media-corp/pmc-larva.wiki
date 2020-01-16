@@ -11,6 +11,8 @@ README.
 
 Note: the spite should be loaded using the [ajaxIconSprite JS](https://github.com/penske-media-corp/pmc-larva/blob/master/packages/larva-js/src/utils/ajaxIconSprite.js) module, and icons may be briefly invisible while it is loaded. If your SVG needs to be visible immediately (e.g. logo in the header), use the inline SVG method described below.
 
+(todo: add directions for using ajaxIconSprite)
+
 ## SVG in CSS 
 
 To use SVG icons in CSS, you should:

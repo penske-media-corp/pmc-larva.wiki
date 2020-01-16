@@ -1,4 +1,6 @@
-JS is organized by "interface modules" – not to be confused with larva-patterns/modules – and should live inside assets/src/js/interface, and consist of the following files:
+The following notes are oriented around contributing to Larva, but are also applicable to themes inside  – and should live inside assets/src/js/interface.
+
+JS is organized by "interface modules" – not to be confused with larva-patterns/modules – and should follow the following structure:
 
 ```
 | ModuleName

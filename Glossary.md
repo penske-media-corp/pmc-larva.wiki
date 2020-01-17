@@ -1,4 +1,6 @@
-# Pattern Architecture
+After reading through this Glossary, you will likely want to take a look at the [UI Development Workflow here](https://github.com/penske-media-corp/pmc-larva/wiki/UI-Development-Workflow).
+
+## Pattern Architecture
 
 ### Pattern
 A pattern is markup supporting configuration for both data and HTML attribute values via an data object, called the pattern prototype. Each pattern has its own directory inside `project/assets/src/patterns`, and its own built template part inside `project/template-parts/patterns`

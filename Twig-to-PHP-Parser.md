@@ -1,5 +1,7 @@
 The "Twig to PHP Parser" (which more accurately might be named the Twig to PHP String Replacer) processes Twig and replaces a restricted set of syntax WordPress ready PHP templates. We use a limited set of Twig functionality in any templates that are meant to output to PHP with the appropriate escaping.
 
+There should be a command `npm run parser` in package.json that runs this script. 
+
 ## Supported Features
 
 The following are the "magic" syntax and words that are supported by the parser.

@@ -10,10 +10,10 @@ Mustache expressions correspond to variables and, depending on their name, will 
 All variables in mustache expressions must contain one of the following strings:
 
 * `class` or `name`
-* * `{{ o_nav_classes }}`
-* * `{{ modifier_class }}`
-* * `{{ c_input_name }}`
-* * output: `<?php echo esc_attr( $variable_for_class_or_name ); ?>`
+** `{{ o_nav_classes }}`
+** `{{ modifier_class }}`
+** `{{ c_input_name }}`
+** output: `<?php echo esc_attr( $variable_for_class_or_name ); ?>`
 * `url`
 * * `{{ c_title_permalink_url }}`
 * * `{{ c_figure_src_url }}`

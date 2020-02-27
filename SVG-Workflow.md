@@ -37,16 +37,23 @@ This will output optimized SVGs to the build/svg directory.
 
 ### 2. Include the SVG in Twig
 
-1. If you are working in Twig (hopefully!), then you can inline the SVG using the following syntax:
+The include syntax for including an SVG is not exactly the same as for a PHP include, since it needs to point to a different directory besides patterns. The Twig parser requires the following structure:
 ```
-{% include '../../build/svg/' ~ module_name_svg ~ '.svg' %}
+{% include '../../build/svg/' ~ module_svg ~ '.svg' %}
 ```
-2. In the Node prototype, add the name of the SVG file in the data object:
+Where `module_name_svg` is the name of the processed SVG file inside `assets/build/svg`. [Here is the source](https://github.com/penske-media-corp/pmc-larva/blob/master/packages/twig-to-php-parser/lib/twig-to-php-parser.php#L76) in the Twig parser, for reference.
+
+In the Node prototype, you must add a string containing the name of the SVG file to the data object:
 ```
 module.exports = {
-    module_name_svg: 'file-name'
+    module_svg: 'file-name'
     // other data ...
 }
+```
+
+In the PHP template, this will output:
+```
+<?php \PMC::render_template( CHILD_THEME_PATH . '/assets/build/svg/' . ( $module_svg ?? '' ) . '.svg', [], true ); ?>
 ```
 
 For an example, refer to the inline SVG in [c-logo](https://bitbucket.org/penskemediacorp/pmc-artnews-2019/src/master/assets/src/patterns/components/c-logo/c-logo.twig) in ArtNews.

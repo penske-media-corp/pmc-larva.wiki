@@ -2,7 +2,7 @@
 
 ### Looking for something specific?
 
-Please see the sidebar to the right for the docs available so far, and search this repo with keywords to location documentation in individual package READMEs.
+Please see the sidebar to the right for the docs available so far, and search this repo with keywords to locate documentation in individual package READMEs.
 
 ### First time here?
 

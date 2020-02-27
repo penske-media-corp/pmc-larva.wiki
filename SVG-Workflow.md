@@ -1,6 +1,10 @@
-In Larva projects, SVGs can be used via an icon sprite, inline in CSS, or as directly inlined SVG e.g. not the sprite.
+In Larva projects, SVGs can be used in three ways: 
 
-## SVG Icon Sprite
+1. an icon sprite
+2. inline in CSS
+3. directly inlined SVG
+
+## Option 1: SVG Icon Sprite
 
 An SVG icon sprite is provided by larva-svg that includes basic, brand-agnostic icons such as social icons, a print icon, search, and envelope. The default icons [can be viewed here](https://penske-media-corp.github.io/pmc-larva/packages/larva/build/svg/defs/sprite.defs.html).
 
@@ -13,7 +17,7 @@ Note: the spite should be loaded using the [ajaxIconSprite JS](https://github.co
 
 (todo: add directions for using ajaxIconSprite)
 
-## SVG in CSS 
+## Option 2: SVG in CSS 
 
 To use SVG icons in CSS, you should:
 
@@ -21,7 +25,7 @@ To use SVG icons in CSS, you should:
 2. Add the SVG source to a Sass variable
 3. Add the SVG as an extension of the `a-icon` CSS algorithm at the project-level. Refer to [this implementation in ArtNews](https://bitbucket.org/penskemediacorp/pmc-artnews-2019/src/master/assets/src/scss/02-algorithms/a-icon.common.async.scss).
 
-## Inline SVG
+## Option 3: Inline SVG
 
 To use an inline SVG outside of CSS or a sprite – that is, the entire SVG markup itself is rendered inline in the HTML, follow these steps: 
 

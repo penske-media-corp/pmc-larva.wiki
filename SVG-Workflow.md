@@ -25,6 +25,7 @@ To use SVG icons in CSS, you should:
 
 To use an inline SVG outside of CSS or a sprite – that is, the entire SVG markup itself is rendered inline in the HTML, follow these steps: 
 
+### 1. Add and optimize the SVG file
 (note, `assets` will be the Larva directory in newer themes, and will be called `larva` in older themes)
 
 1. Add the SVG file to `./assets/src/svg/` (_not_ in the icons directory)
@@ -34,11 +35,13 @@ assets $ node_modules/.bin/svgo -f src/svg -o build/svg
 ``` 
 This will output optimized SVGs to the build/svg directory.
 
-2. If you are working in Twig (hopefully!), then you can inline the SVG using the following syntax:
+### 2. Include the SVG in Twig
+
+1. If you are working in Twig (hopefully!), then you can inline the SVG using the following syntax:
 ```
 {% include '../../build/svg/' ~ module_name_svg ~ '.svg' %}
 ```
-In the Node prototype, add the name of the SVG file in the data object:
+2. In the Node prototype, add the name of the SVG file in the data object:
 ```
 module.exports = {
     module_name_svg: 'file-name'

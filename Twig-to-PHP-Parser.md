@@ -24,6 +24,11 @@ All variables in mustache expressions must contain one of the following strings:
    * `{{ c_title_text }}`
    * `{{ o_figure_caption_text }}`
    * output: `<?php esc_html( $variable_for_text ); ?>`
+* `markup`
+   * `{{ c_dek_markup }}`
+   * output: `<?php wp_kses_post( $c_dek_markup ); ?>`
+* `svg`
+   * Reference the [SVG Workflow Wiki](https://github.com/penske-media-corp/pmc-larva/wiki/SVG-Workflow)
 
 To provide a bit of context, here are the "magic words" as they are used in the parser:
 ```

@@ -11,3 +11,10 @@ Here are the most critical pages for starting out with Larva. You should **read 
 1. [Glossary](https://github.com/penske-media-corp/pmc-larva/wiki/Glossary) - Start here
 2. [UI Development Workflow](https://github.com/penske-media-corp/pmc-larva/wiki/UI-Development-Workflow) - A walk through of developing UI with Larva.
 3. [Larva Demo Videos](https://www.youtube.com/playlist?list=PLuIlodXmVQ6oIixtFBS-VgOfNwoppuZ1S) - A YouTube playlist of demos and pair programming.
+
+### Brands that are using Larva
+
+* [Deadline](https://deadline.com/)
+* [ArtNews](https://artnews.com)
+* [Variety](https://variety.com)
+

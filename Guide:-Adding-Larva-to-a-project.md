@@ -17,8 +17,7 @@ This `init` command will copy a directory called larva/ that contains a starter 
 
 ### Step 2: Move contents larva/ into the root of assets.
 
-This is a fairly manual process. We want 
-
+....todo
 
 
 

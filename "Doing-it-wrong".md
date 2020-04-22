@@ -1,3 +1,5 @@
+* Writing new CSS
+* Writing HTML in PHP files (excluding template-level wrapping markup)
 * Modules including modules
 * Components including components or objects
 * Variants extending more than one variant

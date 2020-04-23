@@ -12,10 +12,10 @@ This workflow will take some getting used to, but once you get the hang of it, y
 All UI must be maintained in the Larva server. If you are creating a new module, these steps will help and can be followed. If you are updating an existing module, these steps will also help, and can also be followed, after number 3.
 
 2. Plan a name for the module. It will likely match the name used by Product, or will be close.
-2. Create a new module in src/patterns/modules that consists of the following:
+2. If the command is available, use `npm run scaffold -- module-name` to scaffold the module files. If not available, create a new module in src/patterns/modules that consists of the following:
     - src/patterns/modules/module.twig - this will contain markup
     - src/patterns/modules/module.prototype.js - this will export the object containing classes and data
-2. In the module.prototype.js, import the exsting pattern objects you plan to use. Refer to other modules' prototype JS files.
+2. In the module.prototype.js, import the existing pattern objects you plan to use e.g. c-heading, o-nav, or c-span. Refer to other modules' prototype JS files and the patterns source in the Larva side of the Larva UI menu.
 3. Write the Twig for the module, including existing patterns as needed with Twig `{% include %}` syntax
     - include a pattern from Larva with: `{% include "@larva/components/c-tagline/c-tagline.twig" with c_tagline %}`
     - include a pattern from the project with: `{% include "@project/objects/o-profile-card/o-profile-card.twig" with o_profile_card %}` where o-profile-card is an object created specifically for the project.

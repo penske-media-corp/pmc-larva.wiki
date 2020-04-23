@@ -1,0 +1,1 @@
+* If you'd like to use browser sync / live reload when developing against the Larva server, you can. Install browser-sync as a devDependency and add it to the `larva` script in package.json. See the [Variety theme](https://bitbucket.org/penskemediacorp/pmc-variety-2020/src/master/assets/package.json) for an example. 

@@ -61,3 +61,9 @@ In the PHP template, this will output:
 ```
 
 For an example, refer to the inline SVG in [c-logo](https://bitbucket.org/penskemediacorp/pmc-artnews-2019/src/master/assets/src/patterns/components/c-logo/c-logo.twig) in ArtNews.
+
+### Notes on adding logos
+
+* The c-logo SVG source needs to have inline height/width 100%
+* The containing element should have a width or max-width
+* Check c-logo in the header on artnews.com for an example
